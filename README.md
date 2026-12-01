@@ -6,7 +6,7 @@
 </td>
 
 <td valign="top">
-<img src="terminal.svg" width="1720">
+<img src="terminal.svg" width="520">
 </td>
 
 </tr>
