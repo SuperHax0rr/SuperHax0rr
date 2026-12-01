@@ -1,7 +1,7 @@
 <table>
 <tr>
 
-<td width="200" valign="top">
+<td width="100" valign="top">
 <img src="ascii_face_pfp.gif?v=2" width="329">
 </td>
 
