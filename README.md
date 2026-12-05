@@ -1,12 +1,12 @@
 
 <table>
 <tr>
-<td valign="top">
-<img src="ascii_face_pfp.gif?v=2" height="470" alt="ASCII Portrait">
+<td width="40%" valign="top">
+<img src="ascii_face_pfp.gif?v=2" width="100%" alt="ASCII Portrait">
 </td>
 
-<td valign="top">
-<img src="terminal.svg" height="470" alt="Terminal">
+<td width="60%" valign="top">
+<img src="terminal.svg" width="100%" alt="Terminal">
 </td>
 </tr>
 </table>
